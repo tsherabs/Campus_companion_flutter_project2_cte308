@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "985947248198",
+    "project_id": "campus-companion-app-d28ea",
+    "storage_bucket": "campus-companion-app-d28ea.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:985947248198:android:b8e72c603753a8a4485c47",
+        "android_client_info": {
+          "package_name": "com.example.campus_companion"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCqMiYPX6Hhem8MwiSJYqQYVOgRdUAyatw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:985947248198:android:9cafcf92bb7b6ea9485c47",
+        "android_client_info": {
+          "package_name": "com.example.campus_companion_flutter.campus_companion_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCqMiYPX6Hhem8MwiSJYqQYVOgRdUAyatw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
